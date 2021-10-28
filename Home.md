@@ -259,6 +259,8 @@ These are some things to avoid doing so computer don't think what you don't thin
 
 ## On the slowness of parsing
 
+so slow, it's probably O(n^2)
+
 This is most likely because of the part orf the parser trying to find whinch shape is connected to which. This might be able to be fixed by implementing a quadtree (i have no idea though) or another way to do it
 
 ## On file formats
@@ -267,4 +269,4 @@ Only works for .png files i think. havent tested others
 
 ## On my sanity 
 
-I am very tired and sleep deprived but im okay (maybe)
+I am very tired and a bit sleep deprived but im okay (maybe)
