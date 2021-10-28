@@ -130,6 +130,8 @@ pushes length of gloabl stack on gloabl satac. *wow meta*
 
 ## Container
 
+value of container is, well, value of container. value as in value that gets used by control shape.
+
 5 no : no
 
 If container is empty, pop top of stack and put it in container. If contianer has something, push that on to stack and container is empty *sad contaainer noises*
@@ -210,11 +212,14 @@ swap swaps a and b
 
 ## logical opeerations maybe i thikn
 
+
+kinda like [arithmatic](https://github.com/PhotonNikko/shapes/wiki#basically-arithmatic), might push back popped values if data types dont match.
+
 ### gates
 
 8 no : idk idk
 
-kinda like 
+pop 2 values
 
 | number of side | python equivalent |
 |----------------|-------------------|
@@ -222,5 +227,44 @@ kinda like
 | 3              | not               |
 | 4              | and               |
 
+### compaerereererer
 
+8 no : yes
 
+| number of holes | operation |
+|-----------------|-----------|
+| 2               | <         |
+| 3               | ==        |
+| 4               | >         |
+
+## mini stack
+
+5 no : yes
+
+pop value from global stack. 
+
+if popped value is 0, pop value from mini stack and push it to global stack
+if popped value is 1, pop value from global stack again and push it to mini stack.
+if popped value is 2, push length of mini stack to global stack
+else, just do nothing 
+
+# Things to avoid
+
+These are some things to avoid doing so computer don't think what you don't think. 
+
+ 1. Beveled corners. If you want computer to think it is not circular, make the corners sharp.
+ 2. connecting shapes on corners. This might make computer think a shae has more sides.
+
+# Notes
+
+## On the slowness of parsing
+
+This is most likely because of the part orf the parser trying to find whinch shape is connected to which. This might be able to be fixed by implementing a quadtree (i have no idea though) or another way to do it
+
+## On file formats
+
+Only works for .png files i think. havent tested others
+
+## On my sanity 
+
+I am very tired and sleep deprived but im okay (maybe)
