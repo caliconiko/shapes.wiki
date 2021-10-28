@@ -27,9 +27,9 @@ Path connects shapes. By default, the Instruction pointer decides where to move 
  3. If I can't go anywhere else but go back to where I am from, end program by dead end.
 
 ![1](https://github.com/PhotonNikko/shapes/blob/main/mspaint_xPSqZmj3e5.png)
-![2](https://github.com/PhotonNikko/shapes/blob/main/mspaint_8vcyKzr19c.png)
+![2]()https://github.com/PhotonNikko/shapes/blob/main/mspaint_bMsZtDOqmE.png
 ![3](https://github.com/PhotonNikko/shapes/blob/main/mspaint_0Qg2renkB9.png)
-![4](https://github.com/PhotonNikko/shapes/blob/main/mspaint_bMsZtDOqmE.png)
+![4](https://github.com/PhotonNikko/shapes/blob/main/mspaint_8vcyKzr19c.png)
 ![5](https://github.com/PhotonNikko/shapes/blob/main/mspaint_BzndaDyZKJ.png)
 
 # stack and data
