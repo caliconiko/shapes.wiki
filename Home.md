@@ -86,6 +86,8 @@ Convex 6 sided shape with any number of holes
 
 A convex circular shape with one three sided hole.
 
+The program starts from here
+
 There can be only one of this in a program. And it can only be connected to one thing.
 
 ## End 
@@ -130,7 +132,7 @@ pushes length of gloabl stack on gloabl satac. *wow meta*
 
 ## Container
 
-value of container is, well, value of container. value as in value that gets used by control shape.
+value of container is, well, value of container. value as in value that gets used by the control shape.
 
 5 no : no
 
