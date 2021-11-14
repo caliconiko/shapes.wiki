@@ -265,6 +265,10 @@ so slow, it's probably O(n^2)
 
 This is most likely because of the part orf the parser trying to find whinch shape is connected to which. This might be able to be fixed by implementing a quadtree (i have no idea though) or another way to do it
 
+### EDIT
+
+Not slow anymore. It turns out it's mostly because of `np.unique()`
+
 ## On file formats
 
 Only works for .png files i think. havent tested others
