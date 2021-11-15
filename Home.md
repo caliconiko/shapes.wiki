@@ -8,13 +8,13 @@ Before shapes and paths, colors! So the program knows what things means. Put col
 
 There are soooooo many shapes! Shapes have holes, and sides. Shapes can be convex or concave. Shapes can be circular as well. Holes can have sides too. Words are hard so here are examples.
 
-![](https://github.com/PhotonNikko/shapes/blob/main/mspaint_05T9kKmi2h.png)
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_05T9kKmi2h.png)
 Circular shape with a hole
 
-![](https://github.com/PhotonNikko/shapes/blob/main/mspaint_1no8DDAQeX.png)
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_1no8DDAQeX.png)
 Four sided shape with a four sided hole and a three sided hole
 
-![](https://github.com/PhotonNikko/shapes/blob/main/mspaint_dCh6CMi1Bk.png)
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_dCh6CMi1Bk.png)
 Probably blobby enough to be circular cuz computer stupid
 
 # Path and Instruction pointer
@@ -26,11 +26,11 @@ Path connects shapes. By default, the Instruction pointer decides where to move 
     1. for every shape connected with p, go to the nearest one
  3. If I can't go anywhere else but go back to where I am from, end program by dead end.
 
-![1](https://github.com/PhotonNikko/shapes/blob/main/mspaint_xPSqZmj3e5.png)
-![2](https://github.com/PhotonNikko/shapes/blob/main/mspaint_bMsZtDOqmEa.png)
-![3](https://github.com/PhotonNikko/shapes/blob/main/mspaint_0Qg2renkB9.png)
-![4](https://github.com/PhotonNikko/shapes/blob/main/mspaint_8vcyKzr19c.png)
-![5](https://github.com/PhotonNikko/shapes/blob/main/mspaint_BzndaDyZKJ.png)
+![1](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_xPSqZmj3e5.png)
+![2](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_bMsZtDOqmEa.png)
+![3](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_0Qg2renkB9.png)
+![4](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_8vcyKzr19c.png)
+![5](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_BzndaDyZKJ.png)
 
 # stack and data
 
