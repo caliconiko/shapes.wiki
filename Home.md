@@ -267,7 +267,7 @@ This is most likely because of the part orf the parser trying to find whinch sha
 
 ### EDIT
 
-Not slow anymore. It turns out it's mostly because of `np.unique()`
+Not slow anymore! The main branch is now super fast. See git history to see what I've done because I honestly don't know what I did.
 
 ## On file formats
 
