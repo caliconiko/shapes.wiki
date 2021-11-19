@@ -1,6 +1,6 @@
 Welcome to the shapes wiki!
 
->>> POST INSANE WIKI REWRITE SOON™
+> POST INSANE WIKI REWRITE SOON™
 
 # Coloring
 
