@@ -1,5 +1,7 @@
 Welcome to the shapes wiki!
 
+>>> POST INSANE WIKI REWRITE SOON™
+
 # Coloring
 
 Before shapes and paths, colors! So the program knows what things means. Put colors for shapes on the far left edge. Put colors for paths on the far right edge. Put background colors in bottom edge. background colors will be ignore by the interpreter. Shape colors and path Colors can't have a color in common.
@@ -157,6 +159,10 @@ gets input with `<<<` and tries to convert it to int or float, if it isnt possib
 6 yes : no
 
 pops top of stack and prints it out. if stacc empty, just print line
+
+6 yes : 1
+
+same with 6 yes : no but doesn't print new line
 
 ## Data conversion
 
