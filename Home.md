@@ -1,6 +1,6 @@
 Welcome to the shapes wiki!
 
-> POST INSANE WIKI REWRITE SOON™
+> WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
 
 # Coloring
 
