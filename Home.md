@@ -156,6 +156,10 @@ Instead of moving to other shape like normal, pop top of stak, and go to nearest
 
 gets input with `<<<` and tries to convert it to int or float, if it isnt possible just dont convert it. and put it on stacc
 
+7 no : 1 idk
+
+read file as text file using the path at the top of the stack. pushes 0 to the stack if file is not found. pushes 1 to the stack if it cant read file as text
+
 ### Output
 
 6 yes : no
