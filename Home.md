@@ -12,11 +12,18 @@ Before shapes and paths, colors! So the program knows what things means. Put col
 
 There are soooooo many shapes! Shapes have sides. Shapes can be convex or concave. Shapes can be circular as well. Shapes can also have other shapes inside of them as holes. Words are hard so here are examples.
 
-![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_05T9kKmi2h.png)
-Circular shape with a hole
+## Sides
+
+## Circularness
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/circular.png)
+
+## Convex or concave
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_1no8DDAQeX.png)
 Four sided shape with a four sided hole and a three sided hole
+
+## Holes
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_dCh6CMi1Bk.png)
 Probably blobby enough to be circular cuz computer stupid
