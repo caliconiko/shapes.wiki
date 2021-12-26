@@ -22,8 +22,7 @@ There are soooooo many shapes! Shapes have sides. Shapes can be convex or concav
 
 ## [Convex](https://en.wikipedia.org/wiki/Convex_polygon) or [concave](https://en.wikipedia.org/wiki/Concave_polygon)
 
-![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_1no8DDAQeX.png)
-Four sided shape with a four sided hole and a three sided hole
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/convex-concave.png)
 
 ## Holes
 
