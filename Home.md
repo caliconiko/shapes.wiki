@@ -14,6 +14,8 @@ There are soooooo many shapes! Shapes have sides. Shapes can be convex or concav
 
 ## Sides
 
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/sides.png)
+
 ## Circularness
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/circular.png)
