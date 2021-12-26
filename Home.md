@@ -26,8 +26,9 @@ There are soooooo many shapes! Shapes have sides. Shapes can be convex or concav
 
 ## Holes
 
-![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_dCh6CMi1Bk.png)
-Probably blobby enough to be circular cuz computer stupid
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/holes.png)
+
+> current wiki rewriting progress ^
 
 # Path and Instruction pointer
 
