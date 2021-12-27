@@ -28,6 +28,8 @@ There are soooooo many shapes! Shapes have sides. Shapes can be convex or concav
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/holes.png)
 
+## Niko Shape Notation
+
 > current wiki rewriting progress ^
 
 # Path and Instruction pointer
