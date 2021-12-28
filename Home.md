@@ -72,22 +72,20 @@ Convex 6 sided shape with any number of holes
 
 idk means it could be anything. If this answers "the number of holes", it means it could have any number of holes. If this answers "is shape convex?", the shape could be convex or concave.
 
-> current wiki rewriting progress ^
-
 # Path and Instruction pointer
 
-Path connects shapes. By default, the Instruction pointer decides where to move by the following alfgotihtm:
+> BTW, i don't know if I'm using the term "Instruction pointer" right. Feel free to [create an issue](https://github.com/photon-niko/shapes/issues/new) to correct this. You can also do this to correct any part of this wiki.
+
+Path connects shapes. By default, the Instruction pointer decides where to move by the following algorithm:
 
  1. If this is start, go to only connecting shape.
  2. If not start, for every connecting point that is not where I came from, let p be the farthest path from the connecting point that I came from.
     1. for every shape connected with p, go to the nearest one
  3. If I can't go anywhere else but go back to where I am from, end program by dead end.
 
-![1](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_xPSqZmj3e5.png)
-![2](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_bMsZtDOqmEa.png)
-![3](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_0Qg2renkB9.png)
-![4](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_8vcyKzr19c.png)
-![5](https://github.com/photon-niko/shapes/blob/main/wiki_assets/mspaint_BzndaDyZKJ.png)
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/instruction-pointer.png)
+
+> current wiki rewriting progress ^
 
 # stack and data
 
