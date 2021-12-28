@@ -42,6 +42,8 @@ Introducing, Niko Shape Notation (NSN)!
 
 `{number of sides of shape} {is shape convex?}: {number of sides of first hole of shape} {is the first hole of shape convex?}, {number of sides of second hole of shape} {is the second hole of shape convex?}, ..., {number of sides of last hole of shape} {is the last hole of shape convex?}`
 
+> TO DO: turn this into a table
+
 > 1 yes : 3 yes
 
 Convex 1 sided shape with one convex 3 sided hole.
@@ -84,6 +86,8 @@ Path connects shapes. By default, the Instruction pointer decides where to move 
  3. If I can't go anywhere else but go back to where I am from, end program by dead end.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/instruction-pointer.png)
+
+The program above should print "1"
 
 > current wiki rewriting progress ^
 
