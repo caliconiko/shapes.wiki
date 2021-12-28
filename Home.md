@@ -42,35 +42,15 @@ Introducing, Niko Shape Notation (NSN)!
 
 `{number of sides of shape} {is shape convex?}: {number of sides of first hole of shape} {is the first hole of shape convex?}, {number of sides of second hole of shape} {is the second hole of shape convex?}, ..., {number of sides of last hole of shape} {is the last hole of shape convex?}`
 
-> TO DO: turn this into a table
-
-> 1 yes : 3 yes
-
-Convex 1 sided shape with one convex 3 sided hole.
-
-> 6 yes : 4 idk
-
-Convex 6 sided shape with one 4 sided hole.
-
->  8 no : no
-
-Concave 8 sided shape with no holes
-
-> 7 no : yes
-
-Concave 7 sided shape with more than zero holes
-
-> 8 no : idk idk
-
-Concave 8 sided shape with one any sided hole, convex or concave
-
-> 6 yes : 3
-
-Convex 6 sided shape with 3 holes 
-
-> 6 yes : idk
-
-Convex 6 sided shape with any number of holes
+| NSN            | English                                                          |
+|----------------|------------------------------------------------------------------|
+| 1 yes : 3 yes  | Convex 1 sided shape with one convex 3 sided hole.               |
+| 6 yes : 4 idk  | Convex 6 sided shape with one 4 sided hole.                      |
+| 8 no : no      | Concave 8 sided shape with no holes                              |
+| 7 no : yes     | Concave 7 sided shape with more than zero holes                  |
+| 8 no : idk idk | Concave 8 sided shape with one any sided hole, convex or concave |
+| 6 yes : 3      | Convex 6 sided shape with 3 holes                                |
+| 6 yes : idk    | Convex 6 sided shape with any number of holes                    |
 
 idk means it could be anything. If this answers "the number of holes", it means it could have any number of holes. If this answers "is shape convex?", the shape could be convex or concave.
 
