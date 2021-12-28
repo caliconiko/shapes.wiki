@@ -111,35 +111,7 @@ some shapes store values. default shape value is null basicly
 
 This might be th most important part
 
-To make this easier. I will be using Niko Shape Notation.
-
-> 1 yes : 3 yes
-
-Convex circular shape with one convex 3 sided hole.
-
-> 6 yes : 4 idk
-
-Convex 6 sided shape with one 4 sided hole.
-
->  8 no : no
-
-Concave 8 sided shape with no holes
-
-> 7 no : yes
-
-Concave 7 sided shape with more than zero holes
-
-> 8 no : idk idk
-
-Concave 8 sided shape with one any sided hole, convex or concave
-
-> 6 yes : 3
-
-Convex 6 sided shape with 3 holes 
-
-> 6 yes : idk
-
-Convex 6 sided shape with any number of holes
+To make this easier. I will be using Niko Shape Notation ofc
 
 ## Start
 
