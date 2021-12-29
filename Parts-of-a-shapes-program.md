@@ -50,7 +50,7 @@ Introducing, Niko Shape Notation (NSN)!
 
 idk means it could be anything. If this answers "the number of holes", it means it could have any number of holes. If this answers "is shape convex?", the shape could be convex or concave.
 
-# Path and Instruction pointer
+# Paths and Instruction pointer
 
 > BTW, i don't know if I'm using the term "Instruction pointer" right. Feel free to [create an issue](https://github.com/photon-niko/shapes/issues/new) to correct this. You can also do this to correct any part of this wiki.
 
