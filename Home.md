@@ -29,3 +29,8 @@ Only works for .png files i think. havent tested others
 ## On my sanity 
 
 I am very tired and a bit sleep deprived but im okay (maybe)
+
+# Attributions
+
+* I used a modified [Twemoji Bee](https://github.com/twitter/twemoji/blob/master/assets/svg/1f41d.svg)
+* I used a lot of color palettes from [Lospec](https://lospec.com/palette-list)
