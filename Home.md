@@ -10,7 +10,7 @@ Welcome to the shapes wiki!
 These are some things to avoid doing so computer don't think what you don't think. 
 
  1. Beveled corners. If you want computer to think it is not circular, make the corners sharp.
- 2. connecting shapes on corners. This might make computer think a shae has more sides.
+ 2. Too small shapes or too small image resolution
 
 # Notes
 
