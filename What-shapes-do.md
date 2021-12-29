@@ -43,6 +43,27 @@ Here are all the shapes and what they do. First is the first thing that is poppe
 | 3 yes : no    | CONTROL      | For controlling the flow. See Control.                                             |
 | 1 yes : 4 yes | END          | Ends program.                                                                      |
 
+## Read
+
+Reads file at first as text file. Pushes 0 if file is not found. Pushes 1 if it's not possible to read file as text file.
+
+## Container
+
+If value of container is None, pop first and set value to first. If value of container is not None, push value and set container value to None.
+
+## Stack
+
+This shape has a stack. The value of this shape is the top of its stack. 
+
+If size of stack is more than one, pop first, pop second, and:
+
+| If first is   | Then                                                                             |
+|---------------|----------------------------------------------------------------------------------|
+| 0             | Push second to global stack. Pop top of local stack and push it to global stack. |
+| 1             | Push second to local stack.                                                      |
+| 2             | Push second to global stack. Push size of local stack to global stack.           |
+| anything else | Push second and push first to global stack.                                      |
+
 ## Start
 
 A convex circular shape with one three sided hole.
@@ -115,7 +136,7 @@ gets input with `<<<` and tries to convert it to int or float, if it isnt possib
 
 7 no : 1 idk
 
-read file as text file using the path at the top of the stack. pushes 0 to the stack if file is not found. pushes 1 to the stack if it cant read file as text
+
 
 ### Output
 
