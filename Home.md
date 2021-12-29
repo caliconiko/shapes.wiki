@@ -2,8 +2,6 @@ Welcome to the shapes wiki!
 
 > WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
 
-> current wiki rewriting progress ^
-
 # stack and data
 
 there may or may not be (mostly likly there be) a global stack things get put into.
