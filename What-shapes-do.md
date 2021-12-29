@@ -1,1 +1,197 @@
-a
+# stack and data
+
+there may or may not be (mostly likly there be) a global stack things get put into.
+
+when i say stakc, unless specified otherwise, i am talking about The Global Stack
+
+there are two data types: strings and numbers.
+
+booleans are with numbers. false is 0, true is 1
+
+there is noo easy way to print strings in Shapes :(
+
+# Values
+
+some shapes store values. default shape value is null basicly
+
+# What shapes do
+
+This might be th most important part
+
+To make this easier. I will be using Niko Shape Notation ofc
+
+## Start
+
+A convex circular shape with one three sided hole.
+
+The program starts from here
+
+There can be only one of this in a program. And it can only be connected to one thing.
+
+## End 
+
+1 yes : 4 yes
+
+Ends the program.
+
+## Junction
+
+4 yes : no
+
+Does nothing
+
+## Number
+
+5 yes : idk
+
+value of this shape is the number of holes it has
+
+pushes the number of holes the shape has to the global stack
+
+## Basic stack discombabulating maybe idk
+
+### Pop
+
+6 no : no
+
+pops top of stack and throws it away or eats it or something
+
+### Dupe
+
+3 yes : 3
+
+copies top of stack and pushes it on to stack
+
+### Length
+
+2 no : no 
+
+pushes length of gloabl stack on gloabl satac. *wow meta*
+
+## Container
+
+value of container is, well, value of container. value as in value that gets used by the control shape.
+
+5 no : no
+
+If container is empty, pop top of stack and put it in container. If contianer has something, push that on to stack and container is empty *sad contaainer noises*
+
+## Control
+
+3 yes : no
+
+Instead of moving to other shape like normal, pop top of stak, and go to nearest shape with popped value. if there is none, just go to nearest shape with no value.
+
+## Input Outptu
+
+### Input
+
+7 no : no
+
+gets input with `<<<` and tries to convert it to int or float, if it isnt possible just dont convert it. and put it on stacc
+
+7 no : 1 idk
+
+read file as text file using the path at the top of the stack. pushes 0 to the stack if file is not found. pushes 1 to the stack if it cant read file as text
+
+### Output
+
+6 yes : no
+
+pops top of stack and prints it out. if stacc empty, just print line
+
+6 yes : 1
+
+same with 6 yes : no but doesn't print new line
+
+## Data conversion
+
+### Check
+
+4 yes : 5 yes
+
+pops top of stack and pushes whether it's a number or not
+
+### To string
+
+4 no : no
+
+Convert to string
+
+### To num
+
+4 no : 1
+
+Try to convert to number
+
+### To char
+
+4 no : 2
+
+pops value, if is string, pushes each char of string. if numm, push `chr(int(value))`
+
+### Char to num
+
+4 no : 3
+
+if popped value is one length string push `ord(value)`, else puch back value
+
+## Basically arithmatic
+
+6 no : yes
+
+pop a, pop b. pushes value depending by the number of holes it has, push:
+
+| number of holes | operation |
+|-----------------|-----------|
+| 1               | a+b       |
+| 2               | a-b       |
+| 3               | a*b       |
+| 4               | a/b       |
+| 5               | a%b       |
+| 6               | concat    |
+| >6              | swap      |
+
+sometimes the operation fails because of the non-mathcing data-types so it returns a and b to global stack
+
+concat converts a and b to string and adds them as if `6 no : 1`
+
+swap swaps a and b
+
+## logical opeerations maybe i thikn
+
+
+kinda like [arithmatic](https://github.com/PhotonNikko/shapes/wiki#basically-arithmatic), might push back popped values if data types dont match.
+
+### gates
+
+8 no : idk idk
+
+pop 2 values
+
+| number of side | python equivalent |
+|----------------|-------------------|
+| 1              | or                |
+| 3              | not               |
+| 4              | and               |
+
+### compaerereererer
+
+8 no : yes
+
+| number of holes | operation |
+|-----------------|-----------|
+| 2               | <         |
+| 3               | ==        |
+| 4               | >         |
+
+## mini stack
+
+5 no : yes
+
+pop value from global stack. 
+
+if popped value is 0, pop value from mini stack and push it to global stack
+if popped value is 1, pop value from global stack again and push it to mini stack.
+if popped value is 2, push length of mini stack to global stack
+else, just do nothing 
