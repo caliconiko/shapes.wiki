@@ -2,6 +2,8 @@ Welcome to the shapes wiki!
 
 > WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
 
+* [Parts of a Shapes program](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program)
+* [What shapes do](https://github.com/photon-niko/shapes/wiki/What-shapes-do)
 
 # Things to avoid
 
@@ -18,9 +20,7 @@ so slow, it's probably O(n^2)
 
 This is most likely because of the part orf the parser trying to find whinch shape is connected to which. This might be able to be fixed by implementing a quadtree (i have no idea though) or another way to do it
 
-### EDIT
-
-Not slow anymore! The main branch is now super fast. See git history to see what I've done because I honestly don't know what I did.
+> EDIT: Not slow anymore! The main branch is now super fast. See git history to see what I've done because I honestly don't know what I did.
 
 ## On file formats
 
