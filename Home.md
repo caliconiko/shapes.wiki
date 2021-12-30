@@ -2,8 +2,10 @@ Welcome to the shapes wiki!
 
 > WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
 
-* [Parts of a Shapes program](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program)
-* [What shapes do](https://github.com/photon-niko/shapes/wiki/What-shapes-do)
+0. [Home](https://github.com/photon-niko/shapes/wiki)
+1. [Parts of a Shapes program](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program)
+2. [What shapes do](https://github.com/photon-niko/shapes/wiki/What-shapes-do)
+3. [How to make a Shapes program](https://github.com/photon-niko/shapes/wiki/How-to-make-a-Shapes-program)
 
 # Things to avoid
 
