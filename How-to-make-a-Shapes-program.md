@@ -53,6 +53,10 @@ The swap shapes are there to keep the operation code on top of the stack.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_5v3EdqGrwi.png)
 
+Make shapes for branching. This is why I love Shapes. Branching actually shows up as branches.
 
+The branch would move the instruction pointer to the first branch (from the top) if `+` is inputted, second branch if `-` is inputted, etc. 
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_7fiVO9RGvi.png)
 
 > tutorial in progress
