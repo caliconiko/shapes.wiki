@@ -13,6 +13,10 @@ Vector graphics apps:
 
 # Tutorial
 
-In this tutorial, I'm going to show you how to make a calculator in Shapes. I will be using Krita but you could use anything you want.
+In this tutorial, I'm going to show you how to make a calculator in Shapes. I will be using Inkscape but you could use anything you want.
+
+First, make layers for shapes, paths, and the background.
+
+
 
 > tutorial in progress
