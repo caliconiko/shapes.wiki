@@ -7,13 +7,6 @@ Welcome to the shapes wiki!
 2. [What shapes do](https://github.com/photon-niko/shapes/wiki/What-shapes-do)
 3. [How to make a Shapes program](https://github.com/photon-niko/shapes/wiki/How-to-make-a-Shapes-program)
 
-# Things to avoid
-
-These are some things to avoid doing so computer don't think what you don't think. 
-
- 1. Beveled corners. If you want computer to think it is not circular, make the corners sharp.
- 2. Too small shapes or too small image resolution
-
 # Notes
 
 ## On the slowness of parsing
