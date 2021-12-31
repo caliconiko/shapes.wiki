@@ -29,4 +29,17 @@ Make a start shape. Every shapes program must have this.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_kjGyafpKAa.png)
 
+Make an input shape to get input.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_AO9dVFa3Ir.png)
+
+Convert input.
+
+The arrow shaped shape converts characters to their code. The rest subtracts 42 from the character code.
+
+This will convert `+` to 1, `-` to 3, `*` to 0, and `/` to 5. Which makes it easier to work with later.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_nzwUUf1YRF.png)
+
+
 > tutorial in progress
