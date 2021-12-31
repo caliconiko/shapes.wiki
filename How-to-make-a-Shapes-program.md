@@ -82,3 +82,10 @@ And ta-da! A calculator!
 Here it is in action
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/calculator-in-action.gif)
+
+# Things to avoid
+
+These are some things to avoid doing when making Shapes programs. Some times the parser would think some shapes are what they are not
+
+* Beveled corners. If you want computer to think it is not circular, make the corners sharp.
+* Too small shapes or too small image resolution. This could lead to the parser thinking they are entirely different shapes.
