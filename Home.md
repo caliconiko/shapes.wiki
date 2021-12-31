@@ -1,6 +1,7 @@
 Welcome to the shapes wiki!
 
 > WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
+> EDIT: Yay, I rewrote it!
 
 0. [Home](https://github.com/photon-niko/shapes/wiki)
 1. [Parts of a Shapes program](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program)
