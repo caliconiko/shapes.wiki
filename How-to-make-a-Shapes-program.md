@@ -67,4 +67,18 @@ The operation shape is different for each branch so it would actually do differe
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_bgWsHcBG0v.png)
 
-> tutorial in progress
+Make shapes for outputting the result and ending the program. The rectangles are junctions. They don't do anything besides moving the instruction pointer. Which is good for crossing paths.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_dPWj6W9xok.png)
+
+Tidy it up and add details. This is entirely optional but I like doing it.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_cTMW3lzAc2.png)
+
+And ta-da! A calculator!
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/tutorial.png)
+
+Here it is in action
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/calculator-in-action.gif)
