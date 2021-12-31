@@ -35,11 +35,18 @@ Make an input shape to get input.
 
 Convert input.
 
-The arrow shaped shape converts characters to their code. The rest subtracts 42 from the character code.
+The arrow shaped shape converts characters to their code. The rest subtracts 42 from the character code. The hexagon prints it.
 
 This will convert `+` to 1, `-` to 3, `*` to 0, and `/` to 5. Which makes it easier to work with later.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_nzwUUf1YRF.png)
+
+Connect the shapes. The start shape must be connected to one shape and the program will just stop if it meets a [dead end](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program#paths-and-instruction-pointer).
+
+When run, this will just get input and print the character code of the input subtracted by 42.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_qgfcEyZiJA.png)
+
 
 
 > tutorial in progress
