@@ -59,4 +59,12 @@ The branch would move the instruction pointer to the first branch (from the top)
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_7fiVO9RGvi.png)
 
+Add shapes that do the operations. Put a pop shape, a swap shape, and an operation shape on each branch.
+
+The pop shape is there because number shapes also push the number of holes it has, so we need to get rid of it. The swap shape is for ordering the operand properly so inputting `/`, 4, and 2, won't give you 0.5
+
+The operation shape is different for each branch so it would actually do different things when different operations are chosen.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_bgWsHcBG0v.png)
+
 > tutorial in progress
