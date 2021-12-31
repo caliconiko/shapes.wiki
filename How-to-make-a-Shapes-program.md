@@ -29,7 +29,7 @@ Make a start shape. Every shapes program must have this.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_kjGyafpKAa.png)
 
-Make an input shape to get input.
+Make an input shape to get the operation that will be done.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_AO9dVFa3Ir.png)
 
@@ -46,6 +46,12 @@ Connect the shapes. The start shape must be connected to one shape and the progr
 When run, this will just get input and print the character code of the input subtracted by 42.
 
 ![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_qgfcEyZiJA.png)
+
+Make shapes for getting input numbers.
+
+The swap shapes are there to keep the operation code on top of the stack.
+
+![](https://github.com/photon-niko/shapes/blob/main/wiki_assets/calculator-tutorial/inkscape_5v3EdqGrwi.png)
 
 
 
