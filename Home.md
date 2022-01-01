@@ -11,7 +11,7 @@ Clicky-click-click:
 
 # What?
 
-Shapes is an esolang created by Calico Niko for the Truttle1 esojam. The theme for the jam was Visual, hence the visualness of Shapes.
+Shapes is an esolang created by Calico Niko for the Truttle1 esojam. The theme for the jam was "Visual", hence the visualness of Shapes.
 
 # Notes
 
