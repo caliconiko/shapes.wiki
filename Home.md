@@ -1,13 +1,17 @@
 Welcome to the shapes wiki!
 
-> WARNING: i wrote this wiki when i was insane and sleep deprived. wiki rewriting in progress...
+The wiki about Shapes! 
 
-> EDIT: Yay, I rewrote it!
+Clicky-click-click:
 
 0. [Home](https://github.com/photon-niko/shapes/wiki)
 1. [Parts of a Shapes program](https://github.com/photon-niko/shapes/wiki/Parts-of-a-Shapes-program)
 2. [What shapes do](https://github.com/photon-niko/shapes/wiki/What-shapes-do)
 3. [How to make a Shapes program](https://github.com/photon-niko/shapes/wiki/How-to-make-a-Shapes-program)
+
+# What?
+
+Shapes is an esolang created by Calico Niko for the Truttle1 esojam. The theme for the jam was Visual, hence the visualness of Shapes.
 
 # Notes
 
