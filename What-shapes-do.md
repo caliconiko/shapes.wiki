@@ -36,9 +36,9 @@ Here are all the shapes and what they do. First is the first thing that is poppe
 | 8 no : 1 idk  | OR           | Pops first and second. Pushes `first or second`.                                                                                                           |
 | 8 no : 4 idk  | AND          | Pops first and second. Pushes `first and second`.                                                                                                          |
 | 8 no : 3 idk  | NOT          | Pops first and pushes `not first`.                                                                                                                         |
-| 8 no : 2      | EQUALS       | Pops first and second. Pushes `first == second`.                                                                                                           |
-| 8 no : 3      | LARGER       | Pops first and second. Pushes `first > second`.                                                                                                            |
-| 8 no : 4      | SMALLER      | Pops first and second. Pushes `first < second`.                                                                                                            |
+| 8 no : 2      | SMALLER      | Pops first and second. Pushes `first < second`.                                                                                                            |
+| 8 no : 3      | EQUALS       | Pops first and second. Pushes `first == second`.                                                                                                           |
+| 8 no : 4      | LARGER       | Pops first and second. Pushes `first > second`.                                                                                                            |
 | 2 no : no     | LENGTH       | Pushes the length of stack.                                                                                                                                |
 | 3 yes : no    | CONTROL      | For controlling the flow. See [**Control**](https://github.com/photon-niko/shapes/wiki/What-shapes-do#control).                                            |
 | 1 yes : 4 yes | END          | Ends program.                                                                                                                                              |
